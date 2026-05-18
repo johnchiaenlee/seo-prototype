@@ -1,0 +1,386 @@
+{
+  "_meta": {
+    "description": "Gold standard for topic-graph",
+    "confidence": "HIGH",
+    "source": "LLM-as-researcher"
+  },
+  "topic": "home coffee brewing",
+  "nodes": [
+    {
+      "intent_id": "1",
+      "intent": "Introduction to Home Coffee Brewing",
+      "intent_cluster": "Basics",
+      "primary_keyword": {
+        "keyword": "home coffee brewing guide",
+        "estimated_difficulty": "45"
+      },
+      "secondary_keywords": [
+        "coffee brewing basics",
+        "how to brew coffee at home"
+      ],
+      "strategic_layer": "L1_Pillar",
+      "content_type": "guide",
+      "priority_score": 95,
+      "parent_pillar": null,
+      "sibling_intents": [
+        "2",
+        "3"
+      ],
+      "cross_cluster_links": [
+        "5",
+        "8"
+      ]
+    },
+    {
+      "intent_id": "2",
+      "intent": "Choosing Coffee Beans",
+      "intent_cluster": "Ingredients",
+      "primary_keyword": {
+        "keyword": "best coffee beans for home brewing",
+        "estimated_difficulty": "50"
+      },
+      "secondary_keywords": [
+        "coffee bean types",
+        "arabica vs robusta"
+      ],
+      "strategic_layer": "L2_Support",
+      "content_type": "article",
+      "priority_score": 85,
+      "parent_pillar": "1",
+      "sibling_intents": [
+        "3",
+        "4"
+      ],
+      "cross_cluster_links": [
+        "6",
+        "9"
+      ]
+    },
+    {
+      "intent_id": "3",
+      "intent": "Essential Coffee Brewing Equipment",
+      "intent_cluster": "Equipment",
+      "primary_keyword": {
+        "keyword": "coffee brewing equipment",
+        "estimated_difficulty": "60"
+      },
+      "secondary_keywords": [
+        "coffee maker types",
+        "best coffee grinders"
+      ],
+      "strategic_layer": "L2_Support",
+      "content_type": "listicle",
+      "priority_score": 90,
+      "parent_pillar": "1",
+      "sibling_intents": [
+        "2",
+        "5"
+      ],
+      "cross_cluster_links": [
+        "7",
+        "10"
+      ]
+    },
+    {
+      "intent_id": "4",
+      "intent": "Coffee Brewing Methods",
+      "intent_cluster": "Methods",
+      "primary_keyword": {
+        "keyword": "different coffee brewing methods",
+        "estimated_difficulty": "55"
+      },
+      "secondary_keywords": [
+        "pour over",
+        "french press",
+        "espresso"
+      ],
+      "strategic_layer": "L2_Support",
+      "content_type": "comparison",
+      "priority_score": 88,
+      "parent_pillar": "1",
+      "sibling_intents": [
+        "2",
+        "6"
+      ],
+      "cross_cluster_links": [
+        "8",
+        "11"
+      ]
+    },
+    {
+      "intent_id": "5",
+      "intent": "Troubleshooting Common Brewing Issues",
+      "intent_cluster": "Troubleshooting",
+      "primary_keyword": {
+        "keyword": "coffee brewing problems",
+        "estimated_difficulty": "65"
+      },
+      "secondary_keywords": [
+        "bitter coffee fix",
+        "weak coffee solutions"
+      ],
+      "strategic_layer": "L2_Support",
+      "content_type": "FAQ",
+      "priority_score": 80,
+      "parent_pillar": "1",
+      "sibling_intents": [
+        "3",
+        "7"
+      ],
+      "cross_cluster_links": [
+        "9",
+        "12"
+      ]
+    },
+    {
+      "intent_id": "6",
+      "intent": "Advanced Brewing Techniques",
+      "intent_cluster": "Advanced Techniques",
+      "primary_keyword": {
+        "keyword": "advanced coffee brewing techniques",
+        "estimated_difficulty": "70"
+      },
+      "secondary_keywords": [
+        "cold brew",
+        "siphon brewing"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "tutorial",
+      "priority_score": 75,
+      "parent_pillar": "4",
+      "sibling_intents": [
+        "4",
+        "8"
+      ],
+      "cross_cluster_links": [
+        "10",
+        "13"
+      ]
+    },
+    {
+      "intent_id": "7",
+      "intent": "Cleaning and Maintenance of Coffee Equipment",
+      "intent_cluster": "Maintenance",
+      "primary_keyword": {
+        "keyword": "clean coffee maker",
+        "estimated_difficulty": "40"
+      },
+      "secondary_keywords": [
+        "descale coffee machine",
+        "clean coffee grinder"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "how-to",
+      "priority_score": 78,
+      "parent_pillar": "5",
+      "sibling_intents": [
+        "5",
+        "9"
+      ],
+      "cross_cluster_links": [
+        "11",
+        "14"
+      ]
+    },
+    {
+      "intent_id": "8",
+      "intent": "Coffee Brewing for Beginners",
+      "intent_cluster": "Beginners",
+      "primary_keyword": {
+        "keyword": "beginner coffee brewing tips",
+        "estimated_difficulty": "35"
+      },
+      "secondary_keywords": [
+        "easy coffee recipes",
+        "simple brewing methods"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "guide",
+      "priority_score": 82,
+      "parent_pillar": "4",
+      "sibling_intents": [
+        "6",
+        "10"
+      ],
+      "cross_cluster_links": [
+        "12",
+        "15"
+      ]
+    },
+    {
+      "intent_id": "9",
+      "intent": "Coffee Brewing Accessories",
+      "intent_cluster": "Accessories",
+      "primary_keyword": {
+        "keyword": "coffee brewing accessories",
+        "estimated_difficulty": "48"
+      },
+      "secondary_keywords": [
+        "coffee scales",
+        "milk frothers"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "review",
+      "priority_score": 77,
+      "parent_pillar": "2",
+      "sibling_intents": [
+        "7",
+        "11"
+      ],
+      "cross_cluster_links": [
+        "13",
+        "1"
+      ]
+    },
+    {
+      "intent_id": "10",
+      "intent": "Coffee Brewing Temperature Guide",
+      "intent_cluster": "Temperature",
+      "primary_keyword": {
+        "keyword": "ideal coffee brewing temperature",
+        "estimated_difficulty": "52"
+      },
+      "secondary_keywords": [
+        "coffee water temperature",
+        "brewing temp guide"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "infographic",
+      "priority_score": 79,
+      "parent_pillar": "3",
+      "sibling_intents": [
+        "8",
+        "12"
+      ],
+      "cross_cluster_links": [
+        "14",
+        "2"
+      ]
+    },
+    {
+      "intent_id": "11",
+      "intent": "Coffee Brewing Time Guide",
+      "intent_cluster": "Timing",
+      "primary_keyword": {
+        "keyword": "coffee brewing time",
+        "estimated_difficulty": "47"
+      },
+      "secondary_keywords": [
+        "brew time for coffee",
+        "coffee steeping time"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "guide",
+      "priority_score": 76,
+      "parent_pillar": "4",
+      "sibling_intents": [
+        "9",
+        "13"
+      ],
+      "cross_cluster_links": [
+        "15",
+        "3"
+      ]
+    },
+    {
+      "intent_id": "12",
+      "intent": "Coffee Brewing Water Quality",
+      "intent_cluster": "Water Quality",
+      "primary_keyword": {
+        "keyword": "best water for coffee brewing",
+        "estimated_difficulty": "53"
+      },
+      "secondary_keywords": [
+        "coffee water quality",
+        "filtered water for coffee"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "article",
+      "priority_score": 74,
+      "parent_pillar": "5",
+      "sibling_intents": [
+        "10",
+        "14"
+      ],
+      "cross_cluster_links": [
+        "1",
+        "4"
+      ]
+    },
+    {
+      "intent_id": "13",
+      "intent": "Coffee Brewing for Different Tastes",
+      "intent_cluster": "Taste",
+      "primary_keyword": {
+        "keyword": "coffee brewing for taste",
+        "estimated_difficulty": "56"
+      },
+      "secondary_keywords": [
+        "brew for flavor",
+        "customize coffee taste"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "guide",
+      "priority_score": 73,
+      "parent_pillar": "6",
+      "sibling_intents": [
+        "11",
+        "15"
+      ],
+      "cross_cluster_links": [
+        "2",
+        "5"
+      ]
+    },
+    {
+      "intent_id": "14",
+      "intent": "Coffee Brewing for Health Benefits",
+      "intent_cluster": "Health",
+      "primary_keyword": {
+        "keyword": "healthy coffee brewing",
+        "estimated_difficulty": "49"
+      },
+      "secondary_keywords": [
+        "coffee antioxidants",
+        "low acid coffee"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "article",
+      "priority_score": 72,
+      "parent_pillar": "7",
+      "sibling_intents": [
+        "12",
+        "15"
+      ],
+      "cross_cluster_links": [
+        "3",
+        "6"
+      ]
+    },
+    {
+      "intent_id": "15",
+      "intent": "Sustainable Coffee Brewing Practices",
+      "intent_cluster": "Sustainability",
+      "primary_keyword": {
+        "keyword": "sustainable coffee brewing",
+        "estimated_difficulty": "54"
+      },
+      "secondary_keywords": [
+        "eco-friendly coffee brewing",
+        "sustainable coffee practices"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "guide",
+      "priority_score": 71,
+      "parent_pillar": "8",
+      "sibling_intents": [
+        "13",
+        "14"
+      ],
+      "cross_cluster_links": [
+        "4",
+        "7"
+      ]
+    }
+  ]
+}

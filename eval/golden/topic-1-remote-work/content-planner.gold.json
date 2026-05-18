@@ -1,0 +1,399 @@
+{
+  "_meta": {
+    "description": "Gold standard for content-planner",
+    "confidence": "HIGH",
+    "source": "LLM-as-researcher"
+  },
+  "articles": [
+    {
+      "article_id": "001",
+      "title": "Maximizing Productivity in Remote Work: Strategies and Tools",
+      "article_type": "Guide",
+      "primary_keyword": "remote work productivity",
+      "secondary_keywords": [
+        "remote work tools",
+        "productivity strategies",
+        "work from home efficiency"
+      ],
+      "intent": "Informational",
+      "strategic_layer": "Awareness",
+      "content_type": "Long-form Article",
+      "outline": {
+        "h1": "Maximizing Productivity in Remote Work: Strategies and Tools",
+        "sections": [
+          {
+            "heading": "Introduction to Remote Work Productivity",
+            "subsections": [],
+            "word_count_target": 200
+          },
+          {
+            "heading": "Effective Strategies for Remote Work",
+            "subsections": [
+              "Time Management Techniques",
+              "Setting Up a Productive Workspace",
+              "Balancing Work and Personal Life"
+            ],
+            "word_count_target": 600
+          },
+          {
+            "heading": "Essential Tools for Enhancing Productivity",
+            "subsections": [
+              "Communication Tools",
+              "Project Management Software",
+              "Productivity Apps"
+            ],
+            "word_count_target": 600
+          },
+          {
+            "heading": "Overcoming Common Remote Work Challenges",
+            "subsections": [
+              "Dealing with Distractions",
+              "Maintaining Team Collaboration",
+              "Ensuring Mental Well-being"
+            ],
+            "word_count_target": 400
+          },
+          {
+            "heading": "Conclusion",
+            "subsections": [],
+            "word_count_target": 200
+          }
+        ]
+      },
+      "competitive_gaps": [
+        {
+          "topic": "Balancing Work and Personal Life",
+          "priority": "must_fill",
+          "reason": "Competitors lack depth in this area."
+        }
+      ],
+      "style_directive": {
+        "tone": "Professional and Encouraging",
+        "key_principles": [
+          "Clarity",
+          "Actionable Advice",
+          "Engagement"
+        ]
+      },
+      "internal_link_targets": [
+        {
+          "target_article_id": "002",
+          "anchor_suggestion": "remote work challenges"
+        }
+      ],
+      "defensibility_score": 5,
+      "estimated_word_count": 2000,
+      "priority_sequence": 1
+    },
+    {
+      "article_id": "002",
+      "title": "Overcoming Remote Work Challenges: A Comprehensive Guide",
+      "article_type": "Guide",
+      "primary_keyword": "remote work challenges",
+      "secondary_keywords": [
+        "remote work issues",
+        "work from home problems",
+        "remote work solutions"
+      ],
+      "intent": "Informational",
+      "strategic_layer": "Consideration",
+      "content_type": "Long-form Article",
+      "outline": {
+        "h1": "Overcoming Remote Work Challenges: A Comprehensive Guide",
+        "sections": [
+          {
+            "heading": "Introduction to Remote Work Challenges",
+            "subsections": [],
+            "word_count_target": 150
+          },
+          {
+            "heading": "Common Challenges Faced by Remote Workers",
+            "subsections": [
+              "Isolation and Loneliness",
+              "Communication Barriers",
+              "Time Zone Differences"
+            ],
+            "word_count_target": 500
+          },
+          {
+            "heading": "Strategies to Overcome Remote Work Challenges",
+            "subsections": [
+              "Building a Support Network",
+              "Effective Communication Practices",
+              "Flexible Scheduling"
+            ],
+            "word_count_target": 600
+          },
+          {
+            "heading": "Tools to Help Mitigate Remote Work Issues",
+            "subsections": [
+              "Collaboration Platforms",
+              "Time Management Tools",
+              "Mental Health Resources"
+            ],
+            "word_count_target": 500
+          },
+          {
+            "heading": "Conclusion",
+            "subsections": [],
+            "word_count_target": 150
+          }
+        ]
+      },
+      "competitive_gaps": [
+        {
+          "topic": "Time Zone Differences",
+          "priority": "should_fill",
+          "reason": "Limited coverage by competitors."
+        }
+      ],
+      "style_directive": {
+        "tone": "Supportive and Informative",
+        "key_principles": [
+          "Empathy",
+          "Practical Solutions",
+          "Comprehensive Coverage"
+        ]
+      },
+      "internal_link_targets": [
+        {
+          "target_article_id": "001",
+          "anchor_suggestion": "remote work productivity"
+        }
+      ],
+      "defensibility_score": 4,
+      "estimated_word_count": 1900,
+      "priority_sequence": 2
+    },
+    {
+      "article_id": "003",
+      "title": "Top Tools for Boosting Remote Work Productivity",
+      "article_type": "Listicle",
+      "primary_keyword": "remote work tools",
+      "secondary_keywords": [
+        "best remote work apps",
+        "productivity tools",
+        "work from home software"
+      ],
+      "intent": "Informational",
+      "strategic_layer": "Consideration",
+      "content_type": "Listicle",
+      "outline": {
+        "h1": "Top Tools for Boosting Remote Work Productivity",
+        "sections": [
+          {
+            "heading": "Introduction to Remote Work Tools",
+            "subsections": [],
+            "word_count_target": 150
+          },
+          {
+            "heading": "Best Communication Tools",
+            "subsections": [
+              "Slack",
+              "Zoom",
+              "Microsoft Teams"
+            ],
+            "word_count_target": 400
+          },
+          {
+            "heading": "Top Project Management Software",
+            "subsections": [
+              "Trello",
+              "Asana",
+              "Monday.com"
+            ],
+            "word_count_target": 400
+          },
+          {
+            "heading": "Essential Productivity Apps",
+            "subsections": [
+              "Evernote",
+              "Todoist",
+              "RescueTime"
+            ],
+            "word_count_target": 400
+          },
+          {
+            "heading": "Conclusion",
+            "subsections": [],
+            "word_count_target": 150
+          }
+        ]
+      },
+      "competitive_gaps": [
+        {
+          "topic": "RescueTime",
+          "priority": "optional",
+          "reason": "Emerging tool with growing interest."
+        }
+      ],
+      "style_directive": {
+        "tone": "Engaging and Informative",
+        "key_principles": [
+          "Conciseness",
+          "Utility",
+          "Engagement"
+        ]
+      },
+      "internal_link_targets": [
+        {
+          "target_article_id": "001",
+          "anchor_suggestion": "productivity strategies"
+        }
+      ],
+      "defensibility_score": 3,
+      "estimated_word_count": 1500,
+      "priority_sequence": 3
+    },
+    {
+      "article_id": "004",
+      "title": "How to Maintain Work-Life Balance While Working Remotely",
+      "article_type": "How-To",
+      "primary_keyword": "work-life balance remote work",
+      "secondary_keywords": [
+        "remote work balance",
+        "work from home life balance",
+        "remote work lifestyle"
+      ],
+      "intent": "Informational",
+      "strategic_layer": "Consideration",
+      "content_type": "How-To Guide",
+      "outline": {
+        "h1": "How to Maintain Work-Life Balance While Working Remotely",
+        "sections": [
+          {
+            "heading": "Understanding Work-Life Balance in Remote Work",
+            "subsections": [],
+            "word_count_target": 200
+          },
+          {
+            "heading": "Tips for Achieving Work-Life Balance",
+            "subsections": [
+              "Setting Boundaries",
+              "Creating a Routine",
+              "Prioritizing Self-Care"
+            ],
+            "word_count_target": 600
+          },
+          {
+            "heading": "Tools and Resources for Work-Life Balance",
+            "subsections": [
+              "Time Management Apps",
+              "Mindfulness Resources",
+              "Virtual Social Activities"
+            ],
+            "word_count_target": 400
+          },
+          {
+            "heading": "Conclusion",
+            "subsections": [],
+            "word_count_target": 200
+          }
+        ]
+      },
+      "competitive_gaps": [
+        {
+          "topic": "Virtual Social Activities",
+          "priority": "must_fill",
+          "reason": "High demand for social connection solutions."
+        }
+      ],
+      "style_directive": {
+        "tone": "Supportive and Practical",
+        "key_principles": [
+          "Empathy",
+          "Actionable Advice",
+          "Clarity"
+        ]
+      },
+      "internal_link_targets": [
+        {
+          "target_article_id": "002",
+          "anchor_suggestion": "remote work challenges"
+        }
+      ],
+      "defensibility_score": 4,
+      "estimated_word_count": 1600,
+      "priority_sequence": 4
+    },
+    {
+      "article_id": "005",
+      "title": "The Future of Remote Work: Trends and Predictions",
+      "article_type": "Opinion",
+      "primary_keyword": "future of remote work",
+      "secondary_keywords": [
+        "remote work trends",
+        "work from home future",
+        "remote work predictions"
+      ],
+      "intent": "Informational",
+      "strategic_layer": "Awareness",
+      "content_type": "Opinion Piece",
+      "outline": {
+        "h1": "The Future of Remote Work: Trends and Predictions",
+        "sections": [
+          {
+            "heading": "Introduction to the Future of Remote Work",
+            "subsections": [],
+            "word_count_target": 150
+          },
+          {
+            "heading": "Current Trends in Remote Work",
+            "subsections": [
+              "Increased Flexibility",
+              "Hybrid Work Models",
+              "Technological Advancements"
+            ],
+            "word_count_target": 500
+          },
+          {
+            "heading": "Predictions for the Future",
+            "subsections": [
+              "Global Workforce Integration",
+              "Sustainability and Remote Work",
+              "Evolving Work Culture"
+            ],
+            "word_count_target": 500
+          },
+          {
+            "heading": "Conclusion",
+            "subsections": [],
+            "word_count_target": 150
+          }
+        ]
+      },
+      "competitive_gaps": [
+        {
+          "topic": "Sustainability and Remote Work",
+          "priority": "should_fill",
+          "reason": "Emerging topic with limited coverage."
+        }
+      ],
+      "style_directive": {
+        "tone": "Insightful and Forward-thinking",
+        "key_principles": [
+          "Visionary",
+          "Analytical",
+          "Engaging"
+        ]
+      },
+      "internal_link_targets": [
+        {
+          "target_article_id": "001",
+          "anchor_suggestion": "remote work productivity"
+        }
+      ],
+      "defensibility_score": 3,
+      "estimated_word_count": 1300,
+      "priority_sequence": 5
+    }
+  ],
+  "priority_sequence": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "total_articles": 5
+}

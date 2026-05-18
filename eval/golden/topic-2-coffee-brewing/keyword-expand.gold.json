@@ -1,0 +1,201 @@
+{
+  "_meta": {
+    "description": "Gold standard for keyword-expand",
+    "confidence": "HIGH",
+    "source": "LLM-as-researcher"
+  },
+  "topic": "home coffee brewing",
+  "intent_matrix": {
+    "entities": [
+      "coffee",
+      "coffee maker",
+      "espresso machine",
+      "French press",
+      "grinder",
+      "beans",
+      "filters"
+    ],
+    "actions": [
+      "brew",
+      "grind",
+      "choose",
+      "buy",
+      "compare",
+      "review",
+      "clean"
+    ],
+    "problems": [
+      "bitter taste",
+      "weak coffee",
+      "over-extraction",
+      "under-extraction",
+      "maintenance"
+    ],
+    "coverage_pct": 85
+  },
+  "expansion_notes": "The keyword expansion covers a wide range of intents from informational guides to commercial product comparisons. The clusters are designed to address both novice and experienced home coffee brewers, ensuring comprehensive coverage of the topic.",
+  "clusters": [
+    {
+      "cluster_id": "C1",
+      "label": "Brewing Methods",
+      "layer": "L1_Pillar",
+      "keywords": [
+        "home coffee brewing methods",
+        "best way to brew coffee at home",
+        "different coffee brewing techniques"
+      ],
+      "hub_description": "Explore various methods for brewing coffee at home, including guides and comparisons."
+    },
+    {
+      "cluster_id": "C2",
+      "label": "Equipment and Tools",
+      "layer": "L2_Support",
+      "keywords": [
+        "best home coffee maker",
+        "espresso machine reviews",
+        "coffee grinder comparison"
+      ],
+      "hub_description": "Detailed reviews and comparisons of coffee brewing equipment and tools."
+    },
+    {
+      "cluster_id": "C3",
+      "label": "Coffee Beans and Grinding",
+      "layer": "L2_Support",
+      "keywords": [
+        "best coffee beans for home brewing",
+        "how to grind coffee beans",
+        "coffee grind size guide"
+      ],
+      "hub_description": "Guides on selecting and grinding coffee beans for optimal home brewing."
+    },
+    {
+      "cluster_id": "C4",
+      "label": "Troubleshooting and Tips",
+      "layer": "L3_Tool",
+      "keywords": [
+        "why does my coffee taste bitter",
+        "how to fix weak coffee",
+        "coffee brewing tips"
+      ],
+      "hub_description": "Solutions and tips for common coffee brewing problems."
+    },
+    {
+      "cluster_id": "C5",
+      "label": "Buying Guides",
+      "layer": "L3_Tool",
+      "keywords": [
+        "best place to buy coffee makers",
+        "coffee maker buying guide",
+        "where to buy coffee beans online"
+      ],
+      "hub_description": "Comprehensive buying guides for coffee makers and beans."
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "home coffee brewing methods",
+      "intent_tag": "informational",
+      "cluster_id": "C1",
+      "strategic_layer": "L1_Pillar",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "best way to brew coffee at home",
+      "intent_tag": "informational",
+      "cluster_id": "C1",
+      "strategic_layer": "L1_Pillar",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "different coffee brewing techniques",
+      "intent_tag": "informational",
+      "cluster_id": "C1",
+      "strategic_layer": "L1_Pillar",
+      "estimated_difficulty": "high"
+    },
+    {
+      "keyword": "best home coffee maker",
+      "intent_tag": "commercial",
+      "cluster_id": "C2",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "high"
+    },
+    {
+      "keyword": "espresso machine reviews",
+      "intent_tag": "informational",
+      "cluster_id": "C2",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "high"
+    },
+    {
+      "keyword": "coffee grinder comparison",
+      "intent_tag": "informational",
+      "cluster_id": "C2",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "best coffee beans for home brewing",
+      "intent_tag": "commercial",
+      "cluster_id": "C3",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "how to grind coffee beans",
+      "intent_tag": "informational",
+      "cluster_id": "C3",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "coffee grind size guide",
+      "intent_tag": "informational",
+      "cluster_id": "C3",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "why does my coffee taste bitter",
+      "intent_tag": "informational",
+      "cluster_id": "C4",
+      "strategic_layer": "L3_Tool",
+      "estimated_difficulty": "low"
+    },
+    {
+      "keyword": "how to fix weak coffee",
+      "intent_tag": "informational",
+      "cluster_id": "C4",
+      "strategic_layer": "L3_Tool",
+      "estimated_difficulty": "low"
+    },
+    {
+      "keyword": "coffee brewing tips",
+      "intent_tag": "informational",
+      "cluster_id": "C4",
+      "strategic_layer": "L3_Tool",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "best place to buy coffee makers",
+      "intent_tag": "commercial",
+      "cluster_id": "C5",
+      "strategic_layer": "L3_Tool",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "coffee maker buying guide",
+      "intent_tag": "informational",
+      "cluster_id": "C5",
+      "strategic_layer": "L3_Tool",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "where to buy coffee beans online",
+      "intent_tag": "commercial",
+      "cluster_id": "C5",
+      "strategic_layer": "L3_Tool",
+      "estimated_difficulty": "medium"
+    }
+  ]
+}

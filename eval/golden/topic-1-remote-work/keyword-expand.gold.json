@@ -1,0 +1,197 @@
+{
+  "_meta": {
+    "description": "Gold standard for keyword-expand",
+    "confidence": "HIGH",
+    "source": "LLM-as-researcher"
+  },
+  "topic": "remote work productivity",
+  "intent_matrix": {
+    "entities": [
+      "remote work",
+      "productivity tools",
+      "home office",
+      "virtual teams",
+      "work-life balance"
+    ],
+    "actions": [
+      "improve",
+      "optimize",
+      "boost",
+      "manage",
+      "increase"
+    ],
+    "problems": [
+      "distractions",
+      "communication issues",
+      "time management",
+      "isolation",
+      "motivation"
+    ],
+    "coverage_pct": 85
+  },
+  "expansion_notes": "The keyword expansion covers a wide range of intents from informational to transactional, addressing common challenges and solutions in remote work productivity. The clusters are designed to guide content creation that targets both broad and specific user needs, ensuring comprehensive coverage of the topic.",
+  "clusters": [
+    {
+      "cluster_id": "C1",
+      "label": "Productivity Strategies",
+      "layer": "L1_Pillar",
+      "keywords": [
+        "remote work productivity tips",
+        "how to improve productivity working from home",
+        "boosting productivity in remote teams"
+      ],
+      "hub_description": "Broad strategies and tips for enhancing productivity in remote work settings."
+    },
+    {
+      "cluster_id": "C2",
+      "label": "Tools and Software",
+      "layer": "L2_Support",
+      "keywords": [
+        "best productivity tools for remote work",
+        "software to improve remote work productivity",
+        "top apps for remote workers"
+      ],
+      "hub_description": "Detailed guides on tools and software that aid in increasing productivity for remote workers."
+    },
+    {
+      "cluster_id": "C3",
+      "label": "Home Office Setup",
+      "layer": "L2_Support",
+      "keywords": [
+        "home office setup for productivity",
+        "ergonomic home office ideas",
+        "best home office equipment for remote work"
+      ],
+      "hub_description": "Guides on setting up a home office that maximizes productivity and comfort."
+    },
+    {
+      "cluster_id": "C4",
+      "label": "Work-Life Balance",
+      "layer": "L1_Pillar",
+      "keywords": [
+        "maintaining work-life balance in remote work",
+        "remote work and mental health",
+        "avoiding burnout while working from home"
+      ],
+      "hub_description": "Strategies and advice for maintaining a healthy work-life balance while working remotely."
+    },
+    {
+      "cluster_id": "C5",
+      "label": "Team Collaboration",
+      "layer": "L3_Tool",
+      "keywords": [
+        "virtual team collaboration tools",
+        "improving communication in remote teams",
+        "managing remote teams effectively"
+      ],
+      "hub_description": "Tools and techniques for enhancing collaboration and communication within remote teams."
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "remote work productivity tips",
+      "intent_tag": "informational",
+      "cluster_id": "C1",
+      "strategic_layer": "L1_Pillar",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "how to improve productivity working from home",
+      "intent_tag": "informational",
+      "cluster_id": "C1",
+      "strategic_layer": "L1_Pillar",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "boosting productivity in remote teams",
+      "intent_tag": "informational",
+      "cluster_id": "C1",
+      "strategic_layer": "L1_Pillar",
+      "estimated_difficulty": "high"
+    },
+    {
+      "keyword": "best productivity tools for remote work",
+      "intent_tag": "commercial",
+      "cluster_id": "C2",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "high"
+    },
+    {
+      "keyword": "software to improve remote work productivity",
+      "intent_tag": "commercial",
+      "cluster_id": "C2",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "high"
+    },
+    {
+      "keyword": "top apps for remote workers",
+      "intent_tag": "commercial",
+      "cluster_id": "C2",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "home office setup for productivity",
+      "intent_tag": "informational",
+      "cluster_id": "C3",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "ergonomic home office ideas",
+      "intent_tag": "informational",
+      "cluster_id": "C3",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "best home office equipment for remote work",
+      "intent_tag": "commercial",
+      "cluster_id": "C3",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "high"
+    },
+    {
+      "keyword": "maintaining work-life balance in remote work",
+      "intent_tag": "informational",
+      "cluster_id": "C4",
+      "strategic_layer": "L1_Pillar",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "remote work and mental health",
+      "intent_tag": "informational",
+      "cluster_id": "C4",
+      "strategic_layer": "L1_Pillar",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "avoiding burnout while working from home",
+      "intent_tag": "informational",
+      "cluster_id": "C4",
+      "strategic_layer": "L1_Pillar",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "virtual team collaboration tools",
+      "intent_tag": "commercial",
+      "cluster_id": "C5",
+      "strategic_layer": "L3_Tool",
+      "estimated_difficulty": "high"
+    },
+    {
+      "keyword": "improving communication in remote teams",
+      "intent_tag": "informational",
+      "cluster_id": "C5",
+      "strategic_layer": "L3_Tool",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "managing remote teams effectively",
+      "intent_tag": "informational",
+      "cluster_id": "C5",
+      "strategic_layer": "L3_Tool",
+      "estimated_difficulty": "high"
+    }
+  ]
+}

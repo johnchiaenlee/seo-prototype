@@ -1,0 +1,260 @@
+{
+  "_meta": {
+    "description": "Gold standard for topic-graph",
+    "confidence": "HIGH",
+    "source": "LLM-as-researcher"
+  },
+  "topic": "remote work productivity",
+  "nodes": [
+    {
+      "intent_id": "1",
+      "intent": "Understanding remote work productivity",
+      "intent_cluster": "general_overview",
+      "primary_keyword": {
+        "keyword": "remote work productivity",
+        "estimated_difficulty": "45"
+      },
+      "secondary_keywords": [
+        "remote work efficiency",
+        "productivity in remote jobs"
+      ],
+      "strategic_layer": "L1_Pillar",
+      "content_type": "guide",
+      "priority_score": 90,
+      "parent_pillar": null,
+      "sibling_intents": [
+        "2",
+        "3"
+      ],
+      "cross_cluster_links": [
+        "5",
+        "6"
+      ]
+    },
+    {
+      "intent_id": "2",
+      "intent": "Tools to enhance remote work productivity",
+      "intent_cluster": "productivity_tools",
+      "primary_keyword": {
+        "keyword": "best tools for remote work productivity",
+        "estimated_difficulty": "50"
+      },
+      "secondary_keywords": [
+        "remote work software",
+        "productivity apps for remote work"
+      ],
+      "strategic_layer": "L2_Support",
+      "content_type": "listicle",
+      "priority_score": 85,
+      "parent_pillar": "1",
+      "sibling_intents": [
+        "3",
+        "4"
+      ],
+      "cross_cluster_links": [
+        "7",
+        "8"
+      ]
+    },
+    {
+      "intent_id": "3",
+      "intent": "Challenges in maintaining remote work productivity",
+      "intent_cluster": "productivity_challenges",
+      "primary_keyword": {
+        "keyword": "remote work productivity challenges",
+        "estimated_difficulty": "60"
+      },
+      "secondary_keywords": [
+        "remote work distractions",
+        "overcoming remote work challenges"
+      ],
+      "strategic_layer": "L2_Support",
+      "content_type": "article",
+      "priority_score": 80,
+      "parent_pillar": "1",
+      "sibling_intents": [
+        "2",
+        "5"
+      ],
+      "cross_cluster_links": [
+        "9",
+        "10"
+      ]
+    },
+    {
+      "intent_id": "4",
+      "intent": "Remote work productivity tips",
+      "intent_cluster": "productivity_tips",
+      "primary_keyword": {
+        "keyword": "tips for remote work productivity",
+        "estimated_difficulty": "40"
+      },
+      "secondary_keywords": [
+        "improve remote work productivity",
+        "remote work efficiency tips"
+      ],
+      "strategic_layer": "L2_Support",
+      "content_type": "checklist",
+      "priority_score": 88,
+      "parent_pillar": "1",
+      "sibling_intents": [
+        "2",
+        "6"
+      ],
+      "cross_cluster_links": [
+        "11",
+        "12"
+      ]
+    },
+    {
+      "intent_id": "5",
+      "intent": "Measuring remote work productivity",
+      "intent_cluster": "productivity_measurement",
+      "primary_keyword": {
+        "keyword": "how to measure remote work productivity",
+        "estimated_difficulty": "55"
+      },
+      "secondary_keywords": [
+        "remote work productivity metrics",
+        "tracking productivity remotely"
+      ],
+      "strategic_layer": "L2_Support",
+      "content_type": "guide",
+      "priority_score": 75,
+      "parent_pillar": "1",
+      "sibling_intents": [
+        "3",
+        "7"
+      ],
+      "cross_cluster_links": [
+        "13",
+        "14"
+      ]
+    },
+    {
+      "intent_id": "6",
+      "intent": "Remote work productivity and mental health",
+      "intent_cluster": "productivity_and_health",
+      "primary_keyword": {
+        "keyword": "remote work productivity mental health",
+        "estimated_difficulty": "65"
+      },
+      "secondary_keywords": [
+        "mental health impact on productivity",
+        "remote work stress management"
+      ],
+      "strategic_layer": "L2_Support",
+      "content_type": "article",
+      "priority_score": 70,
+      "parent_pillar": "1",
+      "sibling_intents": [
+        "4",
+        "8"
+      ],
+      "cross_cluster_links": [
+        "15",
+        "16"
+      ]
+    },
+    {
+      "intent_id": "7",
+      "intent": "Case studies on remote work productivity",
+      "intent_cluster": "case_studies",
+      "primary_keyword": {
+        "keyword": "remote work productivity case studies",
+        "estimated_difficulty": "70"
+      },
+      "secondary_keywords": [
+        "examples of remote work productivity",
+        "case studies on remote work"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "case study",
+      "priority_score": 65,
+      "parent_pillar": "5",
+      "sibling_intents": [
+        "8",
+        "9"
+      ],
+      "cross_cluster_links": [
+        "2",
+        "10"
+      ]
+    },
+    {
+      "intent_id": "8",
+      "intent": "Remote work productivity statistics",
+      "intent_cluster": "productivity_statistics",
+      "primary_keyword": {
+        "keyword": "remote work productivity statistics",
+        "estimated_difficulty": "75"
+      },
+      "secondary_keywords": [
+        "statistics on remote work",
+        "remote work productivity data"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "report",
+      "priority_score": 60,
+      "parent_pillar": "6",
+      "sibling_intents": [
+        "7",
+        "10"
+      ],
+      "cross_cluster_links": [
+        "4",
+        "11"
+      ]
+    },
+    {
+      "intent_id": "9",
+      "intent": "Remote work productivity frameworks",
+      "intent_cluster": "productivity_frameworks",
+      "primary_keyword": {
+        "keyword": "frameworks for remote work productivity",
+        "estimated_difficulty": "68"
+      },
+      "secondary_keywords": [
+        "remote work productivity models",
+        "productivity frameworks"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "guide",
+      "priority_score": 72,
+      "parent_pillar": "5",
+      "sibling_intents": [
+        "7",
+        "11"
+      ],
+      "cross_cluster_links": [
+        "3",
+        "12"
+      ]
+    },
+    {
+      "intent_id": "10",
+      "intent": "Remote work productivity and technology",
+      "intent_cluster": "productivity_and_technology",
+      "primary_keyword": {
+        "keyword": "technology impact on remote work productivity",
+        "estimated_difficulty": "62"
+      },
+      "secondary_keywords": [
+        "tech tools for productivity",
+        "technology in remote work"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "article",
+      "priority_score": 78,
+      "parent_pillar": "5",
+      "sibling_intents": [
+        "8",
+        "12"
+      ],
+      "cross_cluster_links": [
+        "6",
+        "13"
+      ]
+    }
+  ]
+}

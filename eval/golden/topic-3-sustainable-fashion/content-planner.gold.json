@@ -1,0 +1,413 @@
+{
+  "_meta": {
+    "description": "Gold standard for content-planner",
+    "confidence": "HIGH",
+    "source": "LLM-as-researcher"
+  },
+  "articles": [
+    {
+      "article_id": "001",
+      "title": "Top 10 Sustainable Fashion Brands to Watch in 2024",
+      "article_type": "Listicle",
+      "primary_keyword": "sustainable fashion brands",
+      "secondary_keywords": [
+        "eco-friendly clothing",
+        "ethical fashion",
+        "sustainable apparel"
+      ],
+      "intent": "Informational",
+      "strategic_layer": "Awareness",
+      "content_type": "Blog Post",
+      "outline": {
+        "h1": "Top 10 Sustainable Fashion Brands to Watch in 2024",
+        "sections": [
+          {
+            "heading": "Introduction to Sustainable Fashion",
+            "subsections": [],
+            "word_count_target": 150
+          },
+          {
+            "heading": "Criteria for Selecting Sustainable Brands",
+            "subsections": [],
+            "word_count_target": 200
+          },
+          {
+            "heading": "The Top 10 Brands",
+            "subsections": [
+              {
+                "heading": "Brand 1: Patagonia",
+                "word_count_target": 150
+              },
+              {
+                "heading": "Brand 2: Everlane",
+                "word_count_target": 150
+              },
+              {
+                "heading": "Brand 3: Reformation",
+                "word_count_target": 150
+              },
+              {
+                "heading": "Brand 4: Stella McCartney",
+                "word_count_target": 150
+              },
+              {
+                "heading": "Brand 5: Eileen Fisher",
+                "word_count_target": 150
+              },
+              {
+                "heading": "Brand 6: People Tree",
+                "word_count_target": 150
+              },
+              {
+                "heading": "Brand 7: Thought Clothing",
+                "word_count_target": 150
+              },
+              {
+                "heading": "Brand 8: Pact",
+                "word_count_target": 150
+              },
+              {
+                "heading": "Brand 9: Amour Vert",
+                "word_count_target": 150
+              },
+              {
+                "heading": "Brand 10: Veja",
+                "word_count_target": 150
+              }
+            ],
+            "word_count_target": 1500
+          },
+          {
+            "heading": "Conclusion",
+            "subsections": [],
+            "word_count_target": 100
+          }
+        ]
+      },
+      "competitive_gaps": [
+        {
+          "topic": "Emerging sustainable brands",
+          "priority": "must_fill",
+          "reason": "Lack of updated information on new brands entering the market."
+        }
+      ],
+      "style_directive": {
+        "tone": "Engaging and informative",
+        "key_principles": "Clarity, Authority, Inspiration"
+      },
+      "internal_link_targets": [
+        {
+          "target_article_id": "002",
+          "anchor_suggestion": "benefits of sustainable fashion"
+        }
+      ],
+      "defensibility_score": 4,
+      "estimated_word_count": 2000,
+      "priority_sequence": 1
+    },
+    {
+      "article_id": "002",
+      "title": "The Benefits of Choosing Sustainable Fashion",
+      "article_type": "Informative",
+      "primary_keyword": "benefits of sustainable fashion",
+      "secondary_keywords": [
+        "eco-friendly benefits",
+        "ethical clothing advantages",
+        "sustainable fashion impact"
+      ],
+      "intent": "Informational",
+      "strategic_layer": "Consideration",
+      "content_type": "Blog Post",
+      "outline": {
+        "h1": "The Benefits of Choosing Sustainable Fashion",
+        "sections": [
+          {
+            "heading": "Introduction",
+            "subsections": [],
+            "word_count_target": 100
+          },
+          {
+            "heading": "Environmental Benefits",
+            "subsections": [
+              {
+                "heading": "Reduced Carbon Footprint",
+                "word_count_target": 150
+              },
+              {
+                "heading": "Less Water Usage",
+                "word_count_target": 150
+              }
+            ],
+            "word_count_target": 300
+          },
+          {
+            "heading": "Social Benefits",
+            "subsections": [
+              {
+                "heading": "Fair Labor Practices",
+                "word_count_target": 150
+              },
+              {
+                "heading": "Community Support",
+                "word_count_target": 150
+              }
+            ],
+            "word_count_target": 300
+          },
+          {
+            "heading": "Economic Benefits",
+            "subsections": [
+              {
+                "heading": "Long-term Cost Savings",
+                "word_count_target": 150
+              },
+              {
+                "heading": "Supporting Local Economies",
+                "word_count_target": 150
+              }
+            ],
+            "word_count_target": 300
+          },
+          {
+            "heading": "Conclusion",
+            "subsections": [],
+            "word_count_target": 100
+          }
+        ]
+      },
+      "competitive_gaps": [
+        {
+          "topic": "Long-term economic benefits",
+          "priority": "should_fill",
+          "reason": "Limited discussion on economic advantages in existing content."
+        }
+      ],
+      "style_directive": {
+        "tone": "Persuasive and factual",
+        "key_principles": "Credibility, Engagement, Insightfulness"
+      },
+      "internal_link_targets": [
+        {
+          "target_article_id": "001",
+          "anchor_suggestion": "sustainable fashion brands"
+        }
+      ],
+      "defensibility_score": 5,
+      "estimated_word_count": 1200,
+      "priority_sequence": 2
+    },
+    {
+      "article_id": "003",
+      "title": "How to Identify Truly Sustainable Fashion Brands",
+      "article_type": "Guide",
+      "primary_keyword": "identify sustainable fashion brands",
+      "secondary_keywords": [
+        "sustainable fashion criteria",
+        "ethical brand identification",
+        "eco-friendly brand guide"
+      ],
+      "intent": "Educational",
+      "strategic_layer": "Consideration",
+      "content_type": "Blog Post",
+      "outline": {
+        "h1": "How to Identify Truly Sustainable Fashion Brands",
+        "sections": [
+          {
+            "heading": "Introduction",
+            "subsections": [],
+            "word_count_target": 100
+          },
+          {
+            "heading": "Understanding Sustainability in Fashion",
+            "subsections": [],
+            "word_count_target": 200
+          },
+          {
+            "heading": "Key Criteria for Sustainable Brands",
+            "subsections": [
+              {
+                "heading": "Material Sourcing",
+                "word_count_target": 150
+              },
+              {
+                "heading": "Production Processes",
+                "word_count_target": 150
+              },
+              {
+                "heading": "Transparency and Certifications",
+                "word_count_target": 150
+              }
+            ],
+            "word_count_target": 450
+          },
+          {
+            "heading": "Red Flags to Watch Out For",
+            "subsections": [],
+            "word_count_target": 200
+          },
+          {
+            "heading": "Conclusion",
+            "subsections": [],
+            "word_count_target": 100
+          }
+        ]
+      },
+      "competitive_gaps": [
+        {
+          "topic": "Transparency in fashion brands",
+          "priority": "must_fill",
+          "reason": "Consumers need guidance on transparency and certifications."
+        }
+      ],
+      "style_directive": {
+        "tone": "Educational and authoritative",
+        "key_principles": "Clarity, Trustworthiness, Practicality"
+      },
+      "internal_link_targets": [
+        {
+          "target_article_id": "002",
+          "anchor_suggestion": "benefits of sustainable fashion"
+        }
+      ],
+      "defensibility_score": 4,
+      "estimated_word_count": 1100,
+      "priority_sequence": 3
+    },
+    {
+      "article_id": "004",
+      "title": "The Evolution of Sustainable Fashion: Past, Present, and Future",
+      "article_type": "Historical Analysis",
+      "primary_keyword": "evolution of sustainable fashion",
+      "secondary_keywords": [
+        "history of eco-friendly fashion",
+        "sustainable fashion trends",
+        "future of ethical fashion"
+      ],
+      "intent": "Informational",
+      "strategic_layer": "Awareness",
+      "content_type": "Blog Post",
+      "outline": {
+        "h1": "The Evolution of Sustainable Fashion: Past, Present, and Future",
+        "sections": [
+          {
+            "heading": "Introduction",
+            "subsections": [],
+            "word_count_target": 100
+          },
+          {
+            "heading": "The Origins of Sustainable Fashion",
+            "subsections": [],
+            "word_count_target": 200
+          },
+          {
+            "heading": "Current Trends in Sustainable Fashion",
+            "subsections": [],
+            "word_count_target": 200
+          },
+          {
+            "heading": "Future Directions and Innovations",
+            "subsections": [],
+            "word_count_target": 200
+          },
+          {
+            "heading": "Conclusion",
+            "subsections": [],
+            "word_count_target": 100
+          }
+        ]
+      },
+      "competitive_gaps": [
+        {
+          "topic": "Future innovations in sustainable fashion",
+          "priority": "should_fill",
+          "reason": "Limited foresight into future trends and technologies."
+        }
+      ],
+      "style_directive": {
+        "tone": "Reflective and insightful",
+        "key_principles": "Depth, Contextual Understanding, Vision"
+      },
+      "internal_link_targets": [
+        {
+          "target_article_id": "001",
+          "anchor_suggestion": "sustainable fashion brands"
+        }
+      ],
+      "defensibility_score": 3,
+      "estimated_word_count": 1000,
+      "priority_sequence": 4
+    },
+    {
+      "article_id": "005",
+      "title": "Sustainable Fashion on a Budget: Tips and Tricks",
+      "article_type": "How-to",
+      "primary_keyword": "sustainable fashion on a budget",
+      "secondary_keywords": [
+        "affordable eco-friendly clothing",
+        "budget-friendly sustainable fashion",
+        "cheap ethical fashion"
+      ],
+      "intent": "Practical",
+      "strategic_layer": "Consideration",
+      "content_type": "Blog Post",
+      "outline": {
+        "h1": "Sustainable Fashion on a Budget: Tips and Tricks",
+        "sections": [
+          {
+            "heading": "Introduction",
+            "subsections": [],
+            "word_count_target": 100
+          },
+          {
+            "heading": "Shopping Smart: Where to Find Deals",
+            "subsections": [],
+            "word_count_target": 200
+          },
+          {
+            "heading": "DIY and Upcycling Ideas",
+            "subsections": [],
+            "word_count_target": 200
+          },
+          {
+            "heading": "Building a Capsule Wardrobe",
+            "subsections": [],
+            "word_count_target": 200
+          },
+          {
+            "heading": "Conclusion",
+            "subsections": [],
+            "word_count_target": 100
+          }
+        ]
+      },
+      "competitive_gaps": [
+        {
+          "topic": "DIY sustainable fashion",
+          "priority": "optional",
+          "reason": "Growing interest in DIY solutions but not critical."
+        }
+      ],
+      "style_directive": {
+        "tone": "Friendly and practical",
+        "key_principles": "Accessibility, Resourcefulness, Encouragement"
+      },
+      "internal_link_targets": [
+        {
+          "target_article_id": "003",
+          "anchor_suggestion": "identify sustainable fashion brands"
+        }
+      ],
+      "defensibility_score": 4,
+      "estimated_word_count": 900,
+      "priority_sequence": 5
+    }
+  ],
+  "priority_sequence": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "total_articles": 5
+}

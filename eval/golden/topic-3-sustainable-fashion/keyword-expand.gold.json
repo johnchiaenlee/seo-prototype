@@ -1,0 +1,196 @@
+{
+  "_meta": {
+    "description": "Gold standard for keyword-expand",
+    "confidence": "HIGH",
+    "source": "LLM-as-researcher"
+  },
+  "topic": "sustainable fashion brands",
+  "intent_matrix": {
+    "entities": [
+      "sustainable fashion",
+      "eco-friendly clothing",
+      "ethical brands",
+      "green fashion",
+      "slow fashion"
+    ],
+    "actions": [
+      "buy",
+      "compare",
+      "review",
+      "learn",
+      "support"
+    ],
+    "problems": [
+      "environmental impact",
+      "ethical sourcing",
+      "fast fashion alternatives",
+      "supply chain transparency"
+    ],
+    "coverage_pct": 85
+  },
+  "expansion_notes": "The keyword expansion covers a wide range of intents from informational to transactional, addressing both consumer interest in learning about sustainable fashion and their desire to purchase from ethical brands. The clusters are designed to guide users through understanding, choosing, and purchasing sustainable fashion products.",
+  "clusters": [
+    {
+      "cluster_id": "C1",
+      "label": "Understanding Sustainable Fashion",
+      "layer": "L1_Pillar",
+      "keywords": [
+        "what is sustainable fashion",
+        "benefits of sustainable fashion",
+        "sustainable fashion definition"
+      ],
+      "hub_description": "This cluster provides foundational knowledge about sustainable fashion, its benefits, and key concepts."
+    },
+    {
+      "cluster_id": "C2",
+      "label": "Top Sustainable Brands",
+      "layer": "L2_Support",
+      "keywords": [
+        "best sustainable fashion brands",
+        "top eco-friendly clothing brands",
+        "ethical fashion brands list"
+      ],
+      "hub_description": "A comprehensive guide to the leading brands in sustainable fashion, highlighting their unique contributions and offerings."
+    },
+    {
+      "cluster_id": "C3",
+      "label": "Shopping Guides",
+      "layer": "L3_Tool",
+      "keywords": [
+        "where to buy sustainable clothing",
+        "sustainable fashion shopping guide",
+        "eco-friendly clothing stores"
+      ],
+      "hub_description": "Tools and guides to help consumers find and purchase sustainable fashion products easily."
+    },
+    {
+      "cluster_id": "C4",
+      "label": "Comparisons and Reviews",
+      "layer": "L2_Support",
+      "keywords": [
+        "sustainable fashion brands comparison",
+        "ethical clothing reviews",
+        "eco-friendly fashion ratings"
+      ],
+      "hub_description": "Detailed comparisons and reviews of sustainable fashion brands to assist consumers in making informed choices."
+    },
+    {
+      "cluster_id": "C5",
+      "label": "Sustainability Challenges",
+      "layer": "L1_Pillar",
+      "keywords": [
+        "challenges in sustainable fashion",
+        "problems with fast fashion",
+        "ethical sourcing issues"
+      ],
+      "hub_description": "Explores the challenges and issues within the sustainable fashion industry, including fast fashion's impact."
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "what is sustainable fashion",
+      "intent_tag": "informational",
+      "cluster_id": "C1",
+      "strategic_layer": "L1_Pillar",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "benefits of sustainable fashion",
+      "intent_tag": "informational",
+      "cluster_id": "C1",
+      "strategic_layer": "L1_Pillar",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "sustainable fashion definition",
+      "intent_tag": "informational",
+      "cluster_id": "C1",
+      "strategic_layer": "L1_Pillar",
+      "estimated_difficulty": "low"
+    },
+    {
+      "keyword": "best sustainable fashion brands",
+      "intent_tag": "commercial",
+      "cluster_id": "C2",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "high"
+    },
+    {
+      "keyword": "top eco-friendly clothing brands",
+      "intent_tag": "commercial",
+      "cluster_id": "C2",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "high"
+    },
+    {
+      "keyword": "ethical fashion brands list",
+      "intent_tag": "commercial",
+      "cluster_id": "C2",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "where to buy sustainable clothing",
+      "intent_tag": "transactional",
+      "cluster_id": "C3",
+      "strategic_layer": "L3_Tool",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "sustainable fashion shopping guide",
+      "intent_tag": "informational",
+      "cluster_id": "C3",
+      "strategic_layer": "L3_Tool",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "eco-friendly clothing stores",
+      "intent_tag": "navigational",
+      "cluster_id": "C3",
+      "strategic_layer": "L3_Tool",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "sustainable fashion brands comparison",
+      "intent_tag": "informational",
+      "cluster_id": "C4",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "high"
+    },
+    {
+      "keyword": "ethical clothing reviews",
+      "intent_tag": "informational",
+      "cluster_id": "C4",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "eco-friendly fashion ratings",
+      "intent_tag": "informational",
+      "cluster_id": "C4",
+      "strategic_layer": "L2_Support",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "challenges in sustainable fashion",
+      "intent_tag": "informational",
+      "cluster_id": "C5",
+      "strategic_layer": "L1_Pillar",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "problems with fast fashion",
+      "intent_tag": "informational",
+      "cluster_id": "C5",
+      "strategic_layer": "L1_Pillar",
+      "estimated_difficulty": "medium"
+    },
+    {
+      "keyword": "ethical sourcing issues",
+      "intent_tag": "informational",
+      "cluster_id": "C5",
+      "strategic_layer": "L1_Pillar",
+      "estimated_difficulty": "medium"
+    }
+  ]
+}

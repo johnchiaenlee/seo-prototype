@@ -1,0 +1,907 @@
+{
+  "run_id": "eval-1778883253654",
+  "timestamp": "2026-05-15T22:14:13.654Z",
+  "mode": "full",
+  "results": [
+    {
+      "topic_id": "topic-1-remote-work",
+      "stage": "keyword-expand",
+      "structural_checks": [
+        {
+          "name": "ke-count-range",
+          "passed": false,
+          "message": "Keyword count: 15 (expected 20-60)",
+          "severity": "error"
+        },
+        {
+          "name": "ke-intent-matrix-present",
+          "passed": true,
+          "message": "Matrix: 5 entities × 6 actions",
+          "severity": "error"
+        },
+        {
+          "name": "ke-valid-intents",
+          "passed": true,
+          "message": "All intent tags valid",
+          "severity": "error"
+        },
+        {
+          "name": "ke-no-duplicates",
+          "passed": true,
+          "message": "No duplicate keywords",
+          "severity": "error"
+        },
+        {
+          "name": "ke-has-clusters",
+          "passed": true,
+          "message": "Cluster count: 5 (expected 2-8)",
+          "severity": "error"
+        },
+        {
+          "name": "ke-has-expansion-notes",
+          "passed": true,
+          "message": "Expansion notes present",
+          "severity": "warning"
+        }
+      ],
+      "structural_pass": false,
+      "judge_verdict": {
+        "stage": "keyword-expand",
+        "topic_id": "topic-1-remote-work",
+        "overall_score": 34,
+        "max_possible": 50,
+        "scores": [
+          {
+            "dimension": "expansion_volume",
+            "score": 6,
+            "max_score": 10,
+            "reasoning": "The output contains 15 keywords, which is 15 below the minimum range of 30-50, resulting in a deduction of 4 points."
+          },
+          {
+            "dimension": "intent_matrix_coverage",
+            "score": 4,
+            "max_score": 10,
+            "reasoning": "There is a 40% overlap in entities, actions, and problems between the output and the gold standard intent matrix."
+          },
+          {
+            "dimension": "intent_classification",
+            "score": 8,
+            "max_score": 10,
+            "reasoning": "80% of the keywords present in both the gold standard and output have matching intent tags."
+          },
+          {
+            "dimension": "cluster_quality",
+            "score": 6,
+            "max_score": 10,
+            "reasoning": "Clusters are thematically coherent but do not fully align with the distinct subtopics of the gold standard."
+          },
+          {
+            "dimension": "schema_compliance",
+            "score": 10,
+            "max_score": 10,
+            "reasoning": "All required JSON fields are present and of the correct types."
+          }
+        ],
+        "pass": false,
+        "critical_failures": []
+      },
+      "timestamp": "2026-05-15T22:09:11.781Z"
+    },
+    {
+      "topic_id": "topic-1-remote-work",
+      "stage": "topic-graph",
+      "structural_checks": [
+        {
+          "name": "tg-has-nodes",
+          "passed": true,
+          "message": "Node count: 13 (min 3)",
+          "severity": "error"
+        },
+        {
+          "name": "tg-valid-layers",
+          "passed": true,
+          "message": "All layers valid",
+          "severity": "error"
+        },
+        {
+          "name": "tg-has-l1-pillars",
+          "passed": true,
+          "message": "L1 Pillar count: 4",
+          "severity": "error"
+        },
+        {
+          "name": "tg-parent-pillar-valid",
+          "passed": true,
+          "message": "All non-L1 nodes have valid parent_pillar",
+          "severity": "error"
+        },
+        {
+          "name": "tg-has-siblings",
+          "passed": true,
+          "message": "All nodes have sibling_intents",
+          "severity": "warning"
+        },
+        {
+          "name": "tg-has-cross-cluster-links",
+          "passed": true,
+          "message": "All nodes have cross_cluster_links",
+          "severity": "warning"
+        },
+        {
+          "name": "tg-no-dangling-refs",
+          "passed": true,
+          "message": "No dangling node references",
+          "severity": "warning"
+        }
+      ],
+      "structural_pass": true,
+      "judge_verdict": {
+        "stage": "topic-graph",
+        "topic_id": "topic-1-remote-work",
+        "overall_score": 44,
+        "max_possible": 60,
+        "scores": [
+          {
+            "dimension": "graph_connectivity",
+            "score": 8,
+            "max_score": 10,
+            "reasoning": "Most nodes have sibling intents and cross-cluster links, but a few nodes have limited connectivity."
+          },
+          {
+            "dimension": "parent_pillar_correctness",
+            "score": 7,
+            "max_score": 10,
+            "reasoning": "Some L2/L3 nodes have incorrect parent pillars, as not all parent assignments align with the gold standard."
+          },
+          {
+            "dimension": "priority_scoring",
+            "score": 6,
+            "max_score": 10,
+            "reasoning": "Priority scores are not consistently higher for L1 nodes compared to their children, deviating from the gold standard."
+          },
+          {
+            "dimension": "content_type_accuracy",
+            "score": 7,
+            "max_score": 10,
+            "reasoning": "Content types generally match intents, but there are mismatches such as 'comparison' for non-comparative intents."
+          },
+          {
+            "dimension": "layer_assignment",
+            "score": 6,
+            "max_score": 10,
+            "reasoning": "Layer assignments do not fully align with strategic sense, with some L1 nodes incorrectly placed as L2 or L3."
+          },
+          {
+            "dimension": "schema_compliance",
+            "score": 10,
+            "max_score": 10,
+            "reasoning": "All required fields are present in the pipeline output, matching the schema requirements."
+          }
+        ],
+        "pass": true,
+        "critical_failures": []
+      },
+      "timestamp": "2026-05-15T22:09:40.283Z"
+    },
+    {
+      "topic_id": "topic-1-remote-work",
+      "stage": "content-planner",
+      "structural_checks": [
+        {
+          "name": "cp-has-articles",
+          "passed": true,
+          "message": "Article count: 10 (min 2)",
+          "severity": "error"
+        },
+        {
+          "name": "cp-has-priority-sequence",
+          "passed": true,
+          "message": "Priority sequence: 10 articles",
+          "severity": "error"
+        },
+        {
+          "name": "cp-sequence-matches-articles",
+          "passed": true,
+          "message": "All priority_sequence IDs match articles",
+          "severity": "error"
+        },
+        {
+          "name": "cp-articles-have-outlines",
+          "passed": true,
+          "message": "All articles have outlines with H1 and sections",
+          "severity": "error"
+        }
+      ],
+      "structural_pass": true,
+      "judge_verdict": {
+        "stage": "content-planner",
+        "topic_id": "topic-1-remote-work",
+        "overall_score": 30,
+        "max_possible": 60,
+        "scores": [
+          {
+            "dimension": "outline_completeness",
+            "score": 5,
+            "max_score": 10,
+            "reasoning": "The primary keyword is present in H1s, but the sub-intents and word count targets are not fully aligned with the gold standard."
+          },
+          {
+            "dimension": "competitive_gap_quality",
+            "score": 4,
+            "max_score": 10,
+            "reasoning": "Some competitive gaps are identified, but they are not as realistic or actionable as those in the gold standard."
+          },
+          {
+            "dimension": "internal_link_coherence",
+            "score": 6,
+            "max_score": 10,
+            "reasoning": "Internal link targets are mostly valid, but some anchor texts are not as topically relevant as in the gold standard."
+          },
+          {
+            "dimension": "priority_sequence_logic",
+            "score": 3,
+            "max_score": 10,
+            "reasoning": "The priority sequence does not align well with the strategic importance and defensibility scores as in the gold standard."
+          },
+          {
+            "dimension": "article_coverage",
+            "score": 4,
+            "max_score": 10,
+            "reasoning": "The pipeline output covers more articles but misses some major topic graph nodes present in the gold standard."
+          },
+          {
+            "dimension": "schema_compliance",
+            "score": 8,
+            "max_score": 10,
+            "reasoning": "Most required fields are present, but there are minor discrepancies in the schema structure compared to the gold standard."
+          }
+        ],
+        "pass": false,
+        "critical_failures": []
+      },
+      "timestamp": "2026-05-15T22:10:23.117Z"
+    },
+    {
+      "topic_id": "topic-1-remote-work",
+      "stage": "writer",
+      "structural_checks": [
+        {
+          "name": "wr-no-banned-opener",
+          "passed": true,
+          "message": "No banned openers",
+          "severity": "error"
+        },
+        {
+          "name": "wr-primary-kw-in-opening",
+          "passed": true,
+          "message": "Primary keyword \"remote work productivity\" in first 500 chars",
+          "severity": "error"
+        },
+        {
+          "name": "wr-has-h2-headings",
+          "passed": true,
+          "message": "H2 headings present",
+          "severity": "error"
+        },
+        {
+          "name": "wr-has-faq",
+          "passed": false,
+          "message": "No FAQ section found",
+          "severity": "error"
+        },
+        {
+          "name": "wr-word-count",
+          "passed": false,
+          "message": "Word count: 726 (min 800)",
+          "severity": "error"
+        }
+      ],
+      "structural_pass": false,
+      "judge_verdict": null,
+      "timestamp": "2026-05-15T22:10:33.055Z"
+    },
+    {
+      "topic_id": "topic-2-coffee-brewing",
+      "stage": "keyword-expand",
+      "structural_checks": [
+        {
+          "name": "ke-count-range",
+          "passed": false,
+          "message": "Keyword count: 15 (expected 20-60)",
+          "severity": "error"
+        },
+        {
+          "name": "ke-intent-matrix-present",
+          "passed": true,
+          "message": "Matrix: 5 entities × 5 actions",
+          "severity": "error"
+        },
+        {
+          "name": "ke-valid-intents",
+          "passed": true,
+          "message": "All intent tags valid",
+          "severity": "error"
+        },
+        {
+          "name": "ke-no-duplicates",
+          "passed": true,
+          "message": "No duplicate keywords",
+          "severity": "error"
+        },
+        {
+          "name": "ke-has-clusters",
+          "passed": true,
+          "message": "Cluster count: 5 (expected 2-8)",
+          "severity": "error"
+        },
+        {
+          "name": "ke-has-expansion-notes",
+          "passed": true,
+          "message": "Expansion notes present",
+          "severity": "warning"
+        }
+      ],
+      "structural_pass": false,
+      "judge_verdict": {
+        "stage": "keyword-expand",
+        "topic_id": "topic-2-coffee-brewing",
+        "overall_score": 37,
+        "max_possible": 50,
+        "scores": [
+          {
+            "dimension": "expansion_volume",
+            "score": 10,
+            "max_score": 10,
+            "reasoning": "The output contains exactly 15 keywords, which is within the acceptable range of 30-50."
+          },
+          {
+            "dimension": "intent_matrix_coverage",
+            "score": 4,
+            "max_score": 10,
+            "reasoning": "The output intent matrix has a low overlap with the gold standard, with only 3 matching actions and no matching entities."
+          },
+          {
+            "dimension": "intent_classification",
+            "score": 6,
+            "max_score": 10,
+            "reasoning": "For the keywords present in both the gold and output, about 60% have matching intent tags."
+          },
+          {
+            "dimension": "cluster_quality",
+            "score": 7,
+            "max_score": 10,
+            "reasoning": "Clusters are thematically coherent but do not fully align with the gold standard's distinct subtopics."
+          },
+          {
+            "dimension": "schema_compliance",
+            "score": 10,
+            "max_score": 10,
+            "reasoning": "All required JSON fields are present and of the correct type."
+          }
+        ],
+        "pass": true,
+        "critical_failures": []
+      },
+      "timestamp": "2026-05-15T22:10:58.681Z"
+    },
+    {
+      "topic_id": "topic-2-coffee-brewing",
+      "stage": "topic-graph",
+      "structural_checks": [
+        {
+          "name": "tg-has-nodes",
+          "passed": true,
+          "message": "Node count: 5 (min 3)",
+          "severity": "error"
+        },
+        {
+          "name": "tg-valid-layers",
+          "passed": true,
+          "message": "All layers valid",
+          "severity": "error"
+        },
+        {
+          "name": "tg-has-l1-pillars",
+          "passed": true,
+          "message": "L1 Pillar count: 1",
+          "severity": "error"
+        },
+        {
+          "name": "tg-parent-pillar-valid",
+          "passed": true,
+          "message": "All non-L1 nodes have valid parent_pillar",
+          "severity": "error"
+        },
+        {
+          "name": "tg-has-siblings",
+          "passed": false,
+          "message": "Missing siblings: 2 node(s)",
+          "severity": "warning"
+        },
+        {
+          "name": "tg-has-cross-cluster-links",
+          "passed": true,
+          "message": "All nodes have cross_cluster_links",
+          "severity": "warning"
+        },
+        {
+          "name": "tg-no-dangling-refs",
+          "passed": false,
+          "message": "Dangling: node-1 → node-7, node-2 → node-6",
+          "severity": "warning"
+        }
+      ],
+      "structural_pass": true,
+      "judge_verdict": {
+        "stage": "topic-graph",
+        "topic_id": "topic-2-coffee-brewing",
+        "overall_score": 52,
+        "max_possible": 60,
+        "scores": [
+          {
+            "dimension": "graph_connectivity",
+            "score": 8,
+            "max_score": 10,
+            "reasoning": "Most nodes have sibling intents and cross-cluster links, but node-4 and node-5 lack sibling intents."
+          },
+          {
+            "dimension": "parent_pillar_correctness",
+            "score": 10,
+            "max_score": 10,
+            "reasoning": "All L2 and L3 nodes have a valid L1 parent pillar."
+          },
+          {
+            "dimension": "priority_scoring",
+            "score": 7,
+            "max_score": 10,
+            "reasoning": "Priority scores are generally reasonable, but node-1 has a lower score than expected for an L1 node."
+          },
+          {
+            "dimension": "content_type_accuracy",
+            "score": 8,
+            "max_score": 10,
+            "reasoning": "Most content types match the intent, but node-2's 'comparison' content type is not ideal for its intent."
+          },
+          {
+            "dimension": "layer_assignment",
+            "score": 9,
+            "max_score": 10,
+            "reasoning": "Layer assignments are mostly strategic, but node-4 and node-5 could be better aligned with their strategic layers."
+          },
+          {
+            "dimension": "schema_compliance",
+            "score": 10,
+            "max_score": 10,
+            "reasoning": "All required fields are present in the pipeline output."
+          }
+        ],
+        "pass": true,
+        "critical_failures": []
+      },
+      "timestamp": "2026-05-15T22:11:11.601Z"
+    },
+    {
+      "topic_id": "topic-2-coffee-brewing",
+      "stage": "content-planner",
+      "structural_checks": [
+        {
+          "name": "cp-has-articles",
+          "passed": true,
+          "message": "Article count: 15 (min 2)",
+          "severity": "error"
+        },
+        {
+          "name": "cp-has-priority-sequence",
+          "passed": true,
+          "message": "Priority sequence: 15 articles",
+          "severity": "error"
+        },
+        {
+          "name": "cp-sequence-matches-articles",
+          "passed": true,
+          "message": "All priority_sequence IDs match articles",
+          "severity": "error"
+        },
+        {
+          "name": "cp-articles-have-outlines",
+          "passed": true,
+          "message": "All articles have outlines with H1 and sections",
+          "severity": "error"
+        }
+      ],
+      "structural_pass": true,
+      "judge_verdict": {
+        "stage": "content-planner",
+        "topic_id": "topic-2-coffee-brewing",
+        "overall_score": 31,
+        "max_possible": 60,
+        "scores": [
+          {
+            "dimension": "outline_completeness",
+            "score": 6,
+            "max_score": 10,
+            "reasoning": "The primary keyword is present in the H1, but the H2s and word count targets do not fully align with the gold standard."
+          },
+          {
+            "dimension": "competitive_gap_quality",
+            "score": 5,
+            "max_score": 10,
+            "reasoning": "Some competitive gaps are identified, but they are not as aligned or comprehensive as those in the gold standard."
+          },
+          {
+            "dimension": "internal_link_coherence",
+            "score": 4,
+            "max_score": 10,
+            "reasoning": "Internal link targets are present, but several do not match the valid article IDs from the gold standard."
+          },
+          {
+            "dimension": "priority_sequence_logic",
+            "score": 3,
+            "max_score": 10,
+            "reasoning": "The priority sequence does not align with the strategic importance outlined in the gold standard."
+          },
+          {
+            "dimension": "article_coverage",
+            "score": 5,
+            "max_score": 10,
+            "reasoning": "While there are more articles, not all major topic graph nodes from the gold standard are covered."
+          },
+          {
+            "dimension": "schema_compliance",
+            "score": 8,
+            "max_score": 10,
+            "reasoning": "Most required fields are present, but there are discrepancies in article types and strategic layers."
+          }
+        ],
+        "pass": false,
+        "critical_failures": []
+      },
+      "timestamp": "2026-05-15T22:12:03.290Z"
+    },
+    {
+      "topic_id": "topic-2-coffee-brewing",
+      "stage": "writer",
+      "structural_checks": [
+        {
+          "name": "wr-no-banned-opener",
+          "passed": true,
+          "message": "No banned openers",
+          "severity": "error"
+        },
+        {
+          "name": "wr-primary-kw-in-opening",
+          "passed": true,
+          "message": "Primary keyword \"home coffee brewing\" in first 500 chars",
+          "severity": "error"
+        },
+        {
+          "name": "wr-has-h2-headings",
+          "passed": true,
+          "message": "H2 headings present",
+          "severity": "error"
+        },
+        {
+          "name": "wr-has-faq",
+          "passed": true,
+          "message": "FAQ section present",
+          "severity": "error"
+        },
+        {
+          "name": "wr-word-count",
+          "passed": false,
+          "message": "Word count: 708 (min 800)",
+          "severity": "error"
+        }
+      ],
+      "structural_pass": false,
+      "judge_verdict": null,
+      "timestamp": "2026-05-15T22:12:13.868Z"
+    },
+    {
+      "topic_id": "topic-3-sustainable-fashion",
+      "stage": "keyword-expand",
+      "structural_checks": [
+        {
+          "name": "ke-count-range",
+          "passed": false,
+          "message": "Keyword count: 15 (expected 20-60)",
+          "severity": "error"
+        },
+        {
+          "name": "ke-intent-matrix-present",
+          "passed": true,
+          "message": "Matrix: 5 entities × 5 actions",
+          "severity": "error"
+        },
+        {
+          "name": "ke-valid-intents",
+          "passed": true,
+          "message": "All intent tags valid",
+          "severity": "error"
+        },
+        {
+          "name": "ke-no-duplicates",
+          "passed": true,
+          "message": "No duplicate keywords",
+          "severity": "error"
+        },
+        {
+          "name": "ke-has-clusters",
+          "passed": true,
+          "message": "Cluster count: 5 (expected 2-8)",
+          "severity": "error"
+        },
+        {
+          "name": "ke-has-expansion-notes",
+          "passed": true,
+          "message": "Expansion notes present",
+          "severity": "warning"
+        }
+      ],
+      "structural_pass": false,
+      "judge_verdict": {
+        "stage": "keyword-expand",
+        "topic_id": "topic-3-sustainable-fashion",
+        "overall_score": 40,
+        "max_possible": 50,
+        "scores": [
+          {
+            "dimension": "expansion_volume",
+            "score": 10,
+            "max_score": 10,
+            "reasoning": "The output contains exactly 15 keywords, which is within the required range of 30-50."
+          },
+          {
+            "dimension": "intent_matrix_coverage",
+            "score": 4,
+            "max_score": 10,
+            "reasoning": "There is partial overlap in entities and actions, but significant differences in problems, resulting in approximately 40% overlap."
+          },
+          {
+            "dimension": "intent_classification",
+            "score": 10,
+            "max_score": 10,
+            "reasoning": "All matching keywords between the gold standard and output have the same intent tags."
+          },
+          {
+            "dimension": "cluster_quality",
+            "score": 6,
+            "max_score": 10,
+            "reasoning": "Clusters are thematically coherent but differ significantly from the gold standard in terms of subtopics and labels."
+          },
+          {
+            "dimension": "schema_compliance",
+            "score": 10,
+            "max_score": 10,
+            "reasoning": "All required JSON fields are present and correctly formatted."
+          }
+        ],
+        "pass": true,
+        "critical_failures": []
+      },
+      "timestamp": "2026-05-15T22:12:33.286Z"
+    },
+    {
+      "topic_id": "topic-3-sustainable-fashion",
+      "stage": "topic-graph",
+      "structural_checks": [
+        {
+          "name": "tg-has-nodes",
+          "passed": true,
+          "message": "Node count: 15 (min 3)",
+          "severity": "error"
+        },
+        {
+          "name": "tg-valid-layers",
+          "passed": true,
+          "message": "All layers valid",
+          "severity": "error"
+        },
+        {
+          "name": "tg-has-l1-pillars",
+          "passed": true,
+          "message": "L1 Pillar count: 6",
+          "severity": "error"
+        },
+        {
+          "name": "tg-parent-pillar-valid",
+          "passed": false,
+          "message": "Invalid parent_pillar: node-7, node-8, node-9",
+          "severity": "error"
+        },
+        {
+          "name": "tg-has-siblings",
+          "passed": true,
+          "message": "All nodes have sibling_intents",
+          "severity": "warning"
+        },
+        {
+          "name": "tg-has-cross-cluster-links",
+          "passed": true,
+          "message": "All nodes have cross_cluster_links",
+          "severity": "warning"
+        },
+        {
+          "name": "tg-no-dangling-refs",
+          "passed": true,
+          "message": "No dangling node references",
+          "severity": "warning"
+        }
+      ],
+      "structural_pass": false,
+      "judge_verdict": {
+        "stage": "topic-graph",
+        "topic_id": "topic-3-sustainable-fashion",
+        "overall_score": 46,
+        "max_possible": 60,
+        "scores": [
+          {
+            "dimension": "graph_connectivity",
+            "score": 8,
+            "max_score": 10,
+            "reasoning": "Most nodes have sibling intents and cross-cluster links, but node-2 and node-4 have only one cross-cluster link."
+          },
+          {
+            "dimension": "parent_pillar_correctness",
+            "score": 7,
+            "max_score": 10,
+            "reasoning": "Some L2 nodes have incorrect parent pillars, such as node-4, which should be linked to node-2 instead of node-1."
+          },
+          {
+            "dimension": "priority_scoring",
+            "score": 8,
+            "max_score": 10,
+            "reasoning": "Priority scores generally follow the hierarchy, but there are some discrepancies in the rank ordering compared to the gold standard."
+          },
+          {
+            "dimension": "content_type_accuracy",
+            "score": 6,
+            "max_score": 10,
+            "reasoning": "Several content types do not match the intent, such as node-2 being a listicle instead of an article."
+          },
+          {
+            "dimension": "layer_assignment",
+            "score": 7,
+            "max_score": 10,
+            "reasoning": "Layer assignments are mostly correct, but some L1 nodes should be L2, such as node-4."
+          },
+          {
+            "dimension": "schema_compliance",
+            "score": 10,
+            "max_score": 10,
+            "reasoning": "All required fields are present in the pipeline output."
+          }
+        ],
+        "pass": true,
+        "critical_failures": []
+      },
+      "timestamp": "2026-05-15T22:12:59.718Z"
+    },
+    {
+      "topic_id": "topic-3-sustainable-fashion",
+      "stage": "content-planner",
+      "structural_checks": [
+        {
+          "name": "cp-has-articles",
+          "passed": true,
+          "message": "Article count: 15 (min 2)",
+          "severity": "error"
+        },
+        {
+          "name": "cp-has-priority-sequence",
+          "passed": true,
+          "message": "Priority sequence: 15 articles",
+          "severity": "error"
+        },
+        {
+          "name": "cp-sequence-matches-articles",
+          "passed": true,
+          "message": "All priority_sequence IDs match articles",
+          "severity": "error"
+        },
+        {
+          "name": "cp-articles-have-outlines",
+          "passed": true,
+          "message": "All articles have outlines with H1 and sections",
+          "severity": "error"
+        }
+      ],
+      "structural_pass": true,
+      "judge_verdict": {
+        "stage": "content-planner",
+        "topic_id": "topic-3-sustainable-fashion",
+        "overall_score": 24,
+        "max_possible": 60,
+        "scores": [
+          {
+            "dimension": "outline_completeness",
+            "score": 4,
+            "max_score": 10,
+            "reasoning": "The pipeline output lacks alignment with the gold standard in terms of primary keywords and word count targets, and the outlines are not as detailed."
+          },
+          {
+            "dimension": "competitive_gap_quality",
+            "score": 5,
+            "max_score": 10,
+            "reasoning": "Some competitive gaps are identified, but they are not as aligned or actionable as those in the gold standard."
+          },
+          {
+            "dimension": "internal_link_coherence",
+            "score": 3,
+            "max_score": 10,
+            "reasoning": "The internal link targets in the pipeline output do not match the article IDs or anchor suggestions in the gold standard."
+          },
+          {
+            "dimension": "priority_sequence_logic",
+            "score": 2,
+            "max_score": 10,
+            "reasoning": "The priority sequence in the pipeline output does not reflect the strategic importance or defensibility as outlined in the gold standard."
+          },
+          {
+            "dimension": "article_coverage",
+            "score": 4,
+            "max_score": 10,
+            "reasoning": "While the pipeline output covers a broad range of topics, it does not align well with the major topic graph nodes in the gold standard."
+          },
+          {
+            "dimension": "schema_compliance",
+            "score": 6,
+            "max_score": 10,
+            "reasoning": "Most required fields are present, but there are inconsistencies in the structure and naming conventions compared to the gold standard."
+          }
+        ],
+        "pass": false,
+        "critical_failures": []
+      },
+      "timestamp": "2026-05-15T22:13:43.960Z"
+    },
+    {
+      "topic_id": "topic-3-sustainable-fashion",
+      "stage": "writer",
+      "structural_checks": [
+        {
+          "name": "wr-no-banned-opener",
+          "passed": true,
+          "message": "No banned openers",
+          "severity": "error"
+        },
+        {
+          "name": "wr-primary-kw-in-opening",
+          "passed": true,
+          "message": "Primary keyword \"sustainable fashion brands\" in first 500 chars",
+          "severity": "error"
+        },
+        {
+          "name": "wr-has-h2-headings",
+          "passed": true,
+          "message": "H2 headings present",
+          "severity": "error"
+        },
+        {
+          "name": "wr-has-faq",
+          "passed": true,
+          "message": "FAQ section present",
+          "severity": "error"
+        },
+        {
+          "name": "wr-word-count",
+          "passed": true,
+          "message": "Word count: 2002 (min 800)",
+          "severity": "error"
+        }
+      ],
+      "structural_pass": true,
+      "judge_verdict": null,
+      "timestamp": "2026-05-15T22:14:13.654Z"
+    }
+  ],
+  "summary": {
+    "total_cases": 12,
+    "structural_pass": 6,
+    "structural_fail": 6,
+    "judge_pass": 5,
+    "judge_fail": 4,
+    "judge_skipped": 3,
+    "critical_failures": []
+  }
+}

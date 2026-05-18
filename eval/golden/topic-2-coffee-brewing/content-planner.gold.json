@@ -1,0 +1,377 @@
+{
+  "_meta": {
+    "description": "Gold standard for content-planner",
+    "confidence": "HIGH",
+    "source": "LLM-as-researcher"
+  },
+  "articles": [
+    {
+      "article_id": "001",
+      "title": "The Ultimate Guide to Home Coffee Brewing",
+      "article_type": "guide",
+      "primary_keyword": "home coffee brewing",
+      "secondary_keywords": [
+        "coffee brewing methods",
+        "best home coffee makers",
+        "coffee brewing tips"
+      ],
+      "intent": "informational",
+      "strategic_layer": "cornerstone",
+      "content_type": "long-form",
+      "outline": {
+        "h1": "The Ultimate Guide to Home Coffee Brewing",
+        "sections": [
+          {
+            "heading": "Introduction to Home Coffee Brewing",
+            "subsections": [],
+            "word_count_target": 300
+          },
+          {
+            "heading": "Popular Coffee Brewing Methods",
+            "subsections": [
+              "Drip Coffee",
+              "French Press",
+              "Espresso",
+              "Pour Over",
+              "Cold Brew"
+            ],
+            "word_count_target": 800
+          },
+          {
+            "heading": "Choosing the Right Coffee Maker for Your Home",
+            "subsections": [],
+            "word_count_target": 500
+          },
+          {
+            "heading": "Tips for Brewing the Perfect Cup",
+            "subsections": [],
+            "word_count_target": 400
+          },
+          {
+            "heading": "Conclusion",
+            "subsections": [],
+            "word_count_target": 200
+          }
+        ]
+      },
+      "competitive_gaps": [
+        {
+          "topic": "Detailed comparison of brewing methods",
+          "priority": "must_fill",
+          "reason": "Competitors lack comprehensive comparisons."
+        }
+      ],
+      "style_directive": {
+        "tone": "informative and engaging",
+        "key_principles": [
+          "clarity",
+          "comprehensiveness",
+          "practicality"
+        ]
+      },
+      "internal_link_targets": [
+        {
+          "target_article_id": "002",
+          "anchor_suggestion": "best coffee beans for home brewing"
+        }
+      ],
+      "defensibility_score": 5,
+      "estimated_word_count": 2200,
+      "priority_sequence": 1
+    },
+    {
+      "article_id": "002",
+      "title": "Top 10 Coffee Beans for Home Brewing",
+      "article_type": "listicle",
+      "primary_keyword": "best coffee beans for home brewing",
+      "secondary_keywords": [
+        "top coffee beans",
+        "coffee bean reviews",
+        "home brewing coffee beans"
+      ],
+      "intent": "informational",
+      "strategic_layer": "supporting",
+      "content_type": "listicle",
+      "outline": {
+        "h1": "Top 10 Coffee Beans for Home Brewing",
+        "sections": [
+          {
+            "heading": "Introduction",
+            "subsections": [],
+            "word_count_target": 200
+          },
+          {
+            "heading": "Criteria for Choosing Coffee Beans",
+            "subsections": [],
+            "word_count_target": 300
+          },
+          {
+            "heading": "The Top 10 Coffee Beans",
+            "subsections": [
+              "Bean #1: Description and Features",
+              "Bean #2: Description and Features",
+              "Bean #3: Description and Features",
+              "Bean #4: Description and Features",
+              "Bean #5: Description and Features",
+              "Bean #6: Description and Features",
+              "Bean #7: Description and Features",
+              "Bean #8: Description and Features",
+              "Bean #9: Description and Features",
+              "Bean #10: Description and Features"
+            ],
+            "word_count_target": 1000
+          },
+          {
+            "heading": "Conclusion",
+            "subsections": [],
+            "word_count_target": 200
+          }
+        ]
+      },
+      "competitive_gaps": [
+        {
+          "topic": "In-depth reviews of each coffee bean",
+          "priority": "should_fill",
+          "reason": "Competitors provide limited reviews."
+        }
+      ],
+      "style_directive": {
+        "tone": "enthusiastic and detailed",
+        "key_principles": [
+          "authenticity",
+          "expertise",
+          "engagement"
+        ]
+      },
+      "internal_link_targets": [
+        {
+          "target_article_id": "001",
+          "anchor_suggestion": "home coffee brewing guide"
+        }
+      ],
+      "defensibility_score": 4,
+      "estimated_word_count": 1700,
+      "priority_sequence": 2
+    },
+    {
+      "article_id": "003",
+      "title": "How to Brew Coffee Using a French Press",
+      "article_type": "how-to",
+      "primary_keyword": "brew coffee with French press",
+      "secondary_keywords": [
+        "French press coffee",
+        "French press brewing tips",
+        "best French press coffee"
+      ],
+      "intent": "transactional",
+      "strategic_layer": "supporting",
+      "content_type": "tutorial",
+      "outline": {
+        "h1": "How to Brew Coffee Using a French Press",
+        "sections": [
+          {
+            "heading": "Introduction to French Press Coffee",
+            "subsections": [],
+            "word_count_target": 200
+          },
+          {
+            "heading": "Step-by-Step French Press Brewing Guide",
+            "subsections": [
+              "Step 1: Gather Your Equipment",
+              "Step 2: Measure and Grind Your Coffee",
+              "Step 3: Heat the Water",
+              "Step 4: Combine Coffee and Water",
+              "Step 5: Steep and Press",
+              "Step 6: Serve and Enjoy"
+            ],
+            "word_count_target": 800
+          },
+          {
+            "heading": "Tips for Perfect French Press Coffee",
+            "subsections": [],
+            "word_count_target": 300
+          },
+          {
+            "heading": "Conclusion",
+            "subsections": [],
+            "word_count_target": 100
+          }
+        ]
+      },
+      "competitive_gaps": [
+        {
+          "topic": "Common mistakes and how to avoid them",
+          "priority": "must_fill",
+          "reason": "Competitors do not address common brewing errors."
+        }
+      ],
+      "style_directive": {
+        "tone": "practical and encouraging",
+        "key_principles": [
+          "simplicity",
+          "usability",
+          "support"
+        ]
+      },
+      "internal_link_targets": [
+        {
+          "target_article_id": "001",
+          "anchor_suggestion": "home coffee brewing methods"
+        }
+      ],
+      "defensibility_score": 4,
+      "estimated_word_count": 1400,
+      "priority_sequence": 3
+    },
+    {
+      "article_id": "004",
+      "title": "The Science Behind Coffee Brewing",
+      "article_type": "explainer",
+      "primary_keyword": "science of coffee brewing",
+      "secondary_keywords": [
+        "coffee extraction",
+        "brewing chemistry",
+        "coffee solubility"
+      ],
+      "intent": "informational",
+      "strategic_layer": "supporting",
+      "content_type": "explainer",
+      "outline": {
+        "h1": "The Science Behind Coffee Brewing",
+        "sections": [
+          {
+            "heading": "Introduction to Coffee Brewing Science",
+            "subsections": [],
+            "word_count_target": 200
+          },
+          {
+            "heading": "Understanding Coffee Extraction",
+            "subsections": [],
+            "word_count_target": 400
+          },
+          {
+            "heading": "The Role of Water in Brewing",
+            "subsections": [],
+            "word_count_target": 300
+          },
+          {
+            "heading": "Temperature and Its Impact on Flavor",
+            "subsections": [],
+            "word_count_target": 300
+          },
+          {
+            "heading": "Conclusion",
+            "subsections": [],
+            "word_count_target": 100
+          }
+        ]
+      },
+      "competitive_gaps": [
+        {
+          "topic": "Detailed explanation of coffee solubility",
+          "priority": "should_fill",
+          "reason": "Competitors provide superficial explanations."
+        }
+      ],
+      "style_directive": {
+        "tone": "educational and insightful",
+        "key_principles": [
+          "accuracy",
+          "depth",
+          "clarity"
+        ]
+      },
+      "internal_link_targets": [
+        {
+          "target_article_id": "001",
+          "anchor_suggestion": "home coffee brewing techniques"
+        }
+      ],
+      "defensibility_score": 5,
+      "estimated_word_count": 1300,
+      "priority_sequence": 4
+    },
+    {
+      "article_id": "005",
+      "title": "Common Mistakes in Home Coffee Brewing and How to Fix Them",
+      "article_type": "problem-solution",
+      "primary_keyword": "coffee brewing mistakes",
+      "secondary_keywords": [
+        "home brewing errors",
+        "fix coffee brewing issues",
+        "improve coffee taste"
+      ],
+      "intent": "informational",
+      "strategic_layer": "supporting",
+      "content_type": "problem-solution",
+      "outline": {
+        "h1": "Common Mistakes in Home Coffee Brewing and How to Fix Them",
+        "sections": [
+          {
+            "heading": "Introduction",
+            "subsections": [],
+            "word_count_target": 200
+          },
+          {
+            "heading": "Mistake #1: Using the Wrong Grind Size",
+            "subsections": [
+              "Solution: Adjusting Grind Size"
+            ],
+            "word_count_target": 300
+          },
+          {
+            "heading": "Mistake #2: Incorrect Water Temperature",
+            "subsections": [
+              "Solution: Optimal Temperature Range"
+            ],
+            "word_count_target": 300
+          },
+          {
+            "heading": "Mistake #3: Over- or Under-Extraction",
+            "subsections": [
+              "Solution: Balancing Extraction"
+            ],
+            "word_count_target": 300
+          },
+          {
+            "heading": "Conclusion",
+            "subsections": [],
+            "word_count_target": 100
+          }
+        ]
+      },
+      "competitive_gaps": [
+        {
+          "topic": "Practical solutions for common brewing issues",
+          "priority": "must_fill",
+          "reason": "Competitors lack actionable solutions."
+        }
+      ],
+      "style_directive": {
+        "tone": "helpful and reassuring",
+        "key_principles": [
+          "practicality",
+          "support",
+          "clarity"
+        ]
+      },
+      "internal_link_targets": [
+        {
+          "target_article_id": "003",
+          "anchor_suggestion": "French press brewing tips"
+        }
+      ],
+      "defensibility_score": 4,
+      "estimated_word_count": 1200,
+      "priority_sequence": 5
+    }
+  ],
+  "priority_sequence": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "total_articles": 5
+}

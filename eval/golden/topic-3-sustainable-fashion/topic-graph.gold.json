@@ -1,0 +1,385 @@
+{
+  "_meta": {
+    "description": "Gold standard for topic-graph",
+    "confidence": "HIGH",
+    "source": "LLM-as-researcher"
+  },
+  "topic": "sustainable fashion brands",
+  "nodes": [
+    {
+      "intent_id": "1",
+      "intent": "Overview of Sustainable Fashion",
+      "intent_cluster": "General Knowledge",
+      "primary_keyword": {
+        "keyword": "sustainable fashion overview",
+        "estimated_difficulty": "45"
+      },
+      "secondary_keywords": [
+        "what is sustainable fashion",
+        "sustainable fashion definition"
+      ],
+      "strategic_layer": "L1_Pillar",
+      "content_type": "guide",
+      "priority_score": 90,
+      "parent_pillar": null,
+      "sibling_intents": [
+        "2",
+        "3"
+      ],
+      "cross_cluster_links": [
+        "5",
+        "8"
+      ]
+    },
+    {
+      "intent_id": "2",
+      "intent": "Top Sustainable Fashion Brands",
+      "intent_cluster": "Brand Lists",
+      "primary_keyword": {
+        "keyword": "best sustainable fashion brands",
+        "estimated_difficulty": "60"
+      },
+      "secondary_keywords": [
+        "top eco-friendly clothing brands",
+        "sustainable clothing companies"
+      ],
+      "strategic_layer": "L1_Pillar",
+      "content_type": "listicle",
+      "priority_score": 85,
+      "parent_pillar": null,
+      "sibling_intents": [
+        "1",
+        "3"
+      ],
+      "cross_cluster_links": [
+        "6",
+        "9"
+      ]
+    },
+    {
+      "intent_id": "3",
+      "intent": "Benefits of Sustainable Fashion",
+      "intent_cluster": "Benefits",
+      "primary_keyword": {
+        "keyword": "benefits of sustainable fashion",
+        "estimated_difficulty": "50"
+      },
+      "secondary_keywords": [
+        "advantages of eco-friendly clothing",
+        "why choose sustainable fashion"
+      ],
+      "strategic_layer": "L1_Pillar",
+      "content_type": "article",
+      "priority_score": 80,
+      "parent_pillar": null,
+      "sibling_intents": [
+        "1",
+        "2"
+      ],
+      "cross_cluster_links": [
+        "7",
+        "10"
+      ]
+    },
+    {
+      "intent_id": "4",
+      "intent": "How to Identify Sustainable Brands",
+      "intent_cluster": "Consumer Guides",
+      "primary_keyword": {
+        "keyword": "identify sustainable fashion brands",
+        "estimated_difficulty": "55"
+      },
+      "secondary_keywords": [
+        "recognize eco-friendly brands",
+        "sustainable brand criteria"
+      ],
+      "strategic_layer": "L2_Support",
+      "content_type": "how-to",
+      "priority_score": 75,
+      "parent_pillar": "1",
+      "sibling_intents": [
+        "5",
+        "6"
+      ],
+      "cross_cluster_links": [
+        "11",
+        "12"
+      ]
+    },
+    {
+      "intent_id": "5",
+      "intent": "Sustainable Fashion Certifications",
+      "intent_cluster": "Certifications",
+      "primary_keyword": {
+        "keyword": "sustainable fashion certifications",
+        "estimated_difficulty": "65"
+      },
+      "secondary_keywords": [
+        "eco-friendly clothing certifications",
+        "green fashion labels"
+      ],
+      "strategic_layer": "L2_Support",
+      "content_type": "guide",
+      "priority_score": 70,
+      "parent_pillar": "1",
+      "sibling_intents": [
+        "4",
+        "6"
+      ],
+      "cross_cluster_links": [
+        "1",
+        "13"
+      ]
+    },
+    {
+      "intent_id": "6",
+      "intent": "Affordable Sustainable Fashion Brands",
+      "intent_cluster": "Affordable Options",
+      "primary_keyword": {
+        "keyword": "affordable sustainable fashion brands",
+        "estimated_difficulty": "70"
+      },
+      "secondary_keywords": [
+        "cheap eco-friendly clothing",
+        "budget sustainable brands"
+      ],
+      "strategic_layer": "L2_Support",
+      "content_type": "listicle",
+      "priority_score": 65,
+      "parent_pillar": "2",
+      "sibling_intents": [
+        "4",
+        "5"
+      ],
+      "cross_cluster_links": [
+        "2",
+        "14"
+      ]
+    },
+    {
+      "intent_id": "7",
+      "intent": "Sustainable Fashion Trends",
+      "intent_cluster": "Trends",
+      "primary_keyword": {
+        "keyword": "sustainable fashion trends",
+        "estimated_difficulty": "55"
+      },
+      "secondary_keywords": [
+        "eco-friendly fashion trends",
+        "green fashion movements"
+      ],
+      "strategic_layer": "L2_Support",
+      "content_type": "article",
+      "priority_score": 60,
+      "parent_pillar": "3",
+      "sibling_intents": [
+        "8",
+        "9"
+      ],
+      "cross_cluster_links": [
+        "3",
+        "15"
+      ]
+    },
+    {
+      "intent_id": "8",
+      "intent": "Impact of Sustainable Fashion",
+      "intent_cluster": "Impact",
+      "primary_keyword": {
+        "keyword": "impact of sustainable fashion",
+        "estimated_difficulty": "60"
+      },
+      "secondary_keywords": [
+        "eco-friendly fashion impact",
+        "sustainable clothing effects"
+      ],
+      "strategic_layer": "L2_Support",
+      "content_type": "report",
+      "priority_score": 75,
+      "parent_pillar": "3",
+      "sibling_intents": [
+        "7",
+        "9"
+      ],
+      "cross_cluster_links": [
+        "1",
+        "10"
+      ]
+    },
+    {
+      "intent_id": "9",
+      "intent": "Challenges in Sustainable Fashion",
+      "intent_cluster": "Challenges",
+      "primary_keyword": {
+        "keyword": "challenges in sustainable fashion",
+        "estimated_difficulty": "65"
+      },
+      "secondary_keywords": [
+        "eco-friendly fashion challenges",
+        "sustainable clothing issues"
+      ],
+      "strategic_layer": "L2_Support",
+      "content_type": "analysis",
+      "priority_score": 70,
+      "parent_pillar": "3",
+      "sibling_intents": [
+        "7",
+        "8"
+      ],
+      "cross_cluster_links": [
+        "2",
+        "11"
+      ]
+    },
+    {
+      "intent_id": "10",
+      "intent": "Future of Sustainable Fashion",
+      "intent_cluster": "Future",
+      "primary_keyword": {
+        "keyword": "future of sustainable fashion",
+        "estimated_difficulty": "50"
+      },
+      "secondary_keywords": [
+        "eco-friendly fashion future",
+        "sustainable clothing future"
+      ],
+      "strategic_layer": "L2_Support",
+      "content_type": "forecast",
+      "priority_score": 80,
+      "parent_pillar": "3",
+      "sibling_intents": [
+        "8",
+        "9"
+      ],
+      "cross_cluster_links": [
+        "3",
+        "12"
+      ]
+    },
+    {
+      "intent_id": "11",
+      "intent": "Sustainable Fashion Materials",
+      "intent_cluster": "Materials",
+      "primary_keyword": {
+        "keyword": "sustainable fashion materials",
+        "estimated_difficulty": "55"
+      },
+      "secondary_keywords": [
+        "eco-friendly clothing materials",
+        "green fashion fabrics"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "resource",
+      "priority_score": 65,
+      "parent_pillar": "4",
+      "sibling_intents": [
+        "12",
+        "13"
+      ],
+      "cross_cluster_links": [
+        "9",
+        "14"
+      ]
+    },
+    {
+      "intent_id": "12",
+      "intent": "Sustainable Fashion Design",
+      "intent_cluster": "Design",
+      "primary_keyword": {
+        "keyword": "sustainable fashion design",
+        "estimated_difficulty": "60"
+      },
+      "secondary_keywords": [
+        "eco-friendly clothing design",
+        "green fashion design"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "guide",
+      "priority_score": 70,
+      "parent_pillar": "4",
+      "sibling_intents": [
+        "11",
+        "13"
+      ],
+      "cross_cluster_links": [
+        "10",
+        "15"
+      ]
+    },
+    {
+      "intent_id": "13",
+      "intent": "Sustainable Fashion Supply Chain",
+      "intent_cluster": "Supply Chain",
+      "primary_keyword": {
+        "keyword": "sustainable fashion supply chain",
+        "estimated_difficulty": "65"
+      },
+      "secondary_keywords": [
+        "eco-friendly clothing supply chain",
+        "green fashion logistics"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "analysis",
+      "priority_score": 75,
+      "parent_pillar": "5",
+      "sibling_intents": [
+        "11",
+        "12"
+      ],
+      "cross_cluster_links": [
+        "5",
+        "14"
+      ]
+    },
+    {
+      "intent_id": "14",
+      "intent": "Sustainable Fashion Marketing",
+      "intent_cluster": "Marketing",
+      "primary_keyword": {
+        "keyword": "sustainable fashion marketing",
+        "estimated_difficulty": "70"
+      },
+      "secondary_keywords": [
+        "eco-friendly clothing marketing",
+        "green fashion promotion"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "strategy",
+      "priority_score": 60,
+      "parent_pillar": "6",
+      "sibling_intents": [
+        "11",
+        "13"
+      ],
+      "cross_cluster_links": [
+        "6",
+        "15"
+      ]
+    },
+    {
+      "intent_id": "15",
+      "intent": "Sustainable Fashion Innovations",
+      "intent_cluster": "Innovations",
+      "primary_keyword": {
+        "keyword": "sustainable fashion innovations",
+        "estimated_difficulty": "55"
+      },
+      "secondary_keywords": [
+        "eco-friendly clothing innovations",
+        "green fashion technology"
+      ],
+      "strategic_layer": "L3_Tool",
+      "content_type": "report",
+      "priority_score": 85,
+      "parent_pillar": "7",
+      "sibling_intents": [
+        "12",
+        "14"
+      ],
+      "cross_cluster_links": [
+        "7",
+        "10"
+      ]
+    }
+  ]
+}
